@@ -5,14 +5,18 @@ stages:
     deps:
     - path: data/raw/customers.csv
       hash: md5
-      md5: 03588dc1425be7a9bf27dc15ef9a2391
-      size: 110
+      md5: ee478767051cd6dadb91cc56f8f87f59
+      size: 125
+    - path: params.yaml
+      hash: md5
+      md5: 0770bcd7bdee940de9992e6116b8fc57
+      size: 38
     - path: src/make_processed.py
       hash: md5
-      md5: 78ab2e7a023d14a68e769c0c6f2753e1
-      size: 328
+      md5: 834eb852967c465e36209a73f92a1a97
+      size: 504
     outs:
     - path: data/processed/customers_clean.csv
       hash: md5
-      md5: 91968cee8a7876a0728519d509400520
-      size: 102
+      md5: e2ed78131500e35225a2db47c7408fb4
+      size: 118
