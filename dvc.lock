@@ -20,3 +20,19 @@ stages:
       hash: md5
       md5: e2ed78131500e35225a2db47c7408fb4
       size: 118
+  validate:
+    cmd: python src/validate.py
+    deps:
+    - path: data/processed/customers_clean.csv
+      hash: md5
+      md5: e2ed78131500e35225a2db47c7408fb4
+      size: 118
+    - path: src/validate.py
+      hash: md5
+      md5: d32ac85c9e37f3dff7b9f68f7ab77356
+      size: 535
+    outs:
+    - path: reports/validation.txt
+      hash: md5
+      md5: 2ac1a8049fc2f1b617b29375f5465fb6
+      size: 78
